@@ -14,3 +14,6 @@ This is a static HTML website. You can run it directly in your browser.
 3. Click **Go Live** in the VS Code status bar.
 
 https://roadmap.sh/projects/single-page-cv
+
+#### Solution link:
+https://roadmap.sh/projects/single-page-cv/solutions?u=65d0a389cba7f7159fcebaed
